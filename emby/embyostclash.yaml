@@ -1,5 +1,11 @@
+规则数量:4
+#不支持的规则数量:0
+#已排除的规则数量:0
 
-  - DOMAIN-SUFFIX, cr18.eu.org
-  - DOMAIN-SUFFIX, saturdayvideo.top
-  - DOMAIN-SUFFIX, emby.wtf
-  - DOMAIN-SUFFIX, syemby.com
+#-----------------以下为解析后的规则-----------------#
+
+payload:
+  - DOMAIN-SUFFIX,cr18.eu.org
+  - DOMAIN-SUFFIX,saturdayvideo.top
+  - DOMAIN-SUFFIX,emby.wtf
+  - DOMAIN-SUFFIX,syemby.com
